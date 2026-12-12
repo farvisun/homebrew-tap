@@ -1,6 +1,6 @@
 cask "motty" do
-  version "0.4.0"
-  sha256 "41a40afe276ce7f7ffdda3ca4ebe05e17ff3a184e60805557ebe1f3ac5dd1ae4"
+  version "0.5.0"
+  sha256 "9b6b626b0190fcc9481760a59f7cbd87b03d98233e3656df23584becd8d6d88b"
 
   url "https://github.com/farvisun/motty/releases/download/v#{version}/Motty-#{version}-universal.dmg"
   name "Motty"
