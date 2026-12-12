@@ -1,6 +1,6 @@
 cask "marpora" do
-  version "1.0.5"
-  sha256 "3f1d2f35f2f042ae795dc605b7120acfd931deeaf54be0e7c8630c189f286bf6"
+  version "1.1.0"
+  sha256 "f6c3223200d53b2fd7e9c913d45bcdbf77ef79109e49f39c202bbdb7f209e76b"
 
   url "https://github.com/farvisun/marpora/releases/download/v#{version}/Marpora_#{version}_universal.dmg"
   name "Marpora"
